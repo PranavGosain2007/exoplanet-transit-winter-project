@@ -1,3 +1,9 @@
+# TARGET: 
+
+
+
+
+
 # Exoplanet Transit Detection: Winter Project
 
 **Astronomy Club · 4-week winter project · freshmen to seniors · no experience required**
