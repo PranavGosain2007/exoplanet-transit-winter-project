@@ -11,6 +11,13 @@
 Learning how GitHub works. Hopefully will start with the Python notebook.
 
 ## 07 December 2026
-- [x] N_00
+- [x] N_00: start @least
 - [ ] 3.1 - 3.3
 - [ ] Version control with git
+
+## 08 December 2026
+- [ ] N_00 finsih
+- [ ] N_01 start @least
+
+
+
